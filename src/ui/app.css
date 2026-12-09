@@ -5039,3 +5039,54 @@ html[dir='rtl'] .learn-arrow {
   text-align: left;
   font-weight: 700;
 }
+
+/* --- looking a word up from the own language ------------------------------------- */
+.lookup-query {
+  margin: 0;
+  font-size: var(--text-md);
+  color: var(--ink-2);
+}
+.lookup-typed {
+  font-weight: 800;
+  color: var(--ink);
+}
+.lookup-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s2);
+}
+.lookup-item {
+  font: inherit;
+  color: var(--ink);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+  text-align: start;
+  padding: var(--s4);
+  border-radius: 16px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  cursor: pointer;
+}
+.lookup-item:hover,
+.lookup-item:focus-visible {
+  border-color: var(--accent);
+}
+.lookup-text {
+  flex: 1;
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+.lookup-word {
+  font-size: var(--text-lg);
+  font-weight: 800;
+  justify-self: start;
+}
+.lookup-go {
+  color: var(--accent);
+  display: grid;
+}

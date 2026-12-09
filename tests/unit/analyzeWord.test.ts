@@ -513,3 +513,64 @@ describe('server key lookup', () => {
     expect(await errorCode(await call({ word: 'Tisch' }, { env: { serviceRoleKey: '' } }))).toBe('not_configured')
   })
 })
+
+describe('analyze-word: looking a word up from the own language', () => {
+  const lookup = (word: string, extra: Record<string, unknown> = {}) => call({ word, lookup: true, targetLanguage: 'de', nativeLanguage: 'fa', ...extra })
+  const answer = {
+    candidates: [
+      { word: 'der Hefter', meaning: 'منگنه', note: 'رایج‌ترین واژه' },
+      { word: 'die Heftmaschine', meaning: 'منگنه', note: 'رسمی‌تر' },
+      { word: 'tackern', meaning: 'منگنه کردن', note: null },
+      { word: 'Hefter / Tacker', meaning: 'منگنه', note: null }, // not one word: dropped
+      { word: 'der Hefter', meaning: 'منگنه', note: null }, // twice: dropped
+      { word: 'die Heftzange', meaning: 'منگنهٔ دستی', note: null },
+      { word: 'die Klammer', meaning: 'سوزن منگنه', note: null }, // over four: dropped
+    ],
+  }
+
+  test('a Persian word gives the German words for it, at most four, each a real entry', async () => {
+    w.aiReplies.push(aiJson(answer))
+    const res = await lookup('منگنه')
+    expect(res.status).toBe(200)
+    const body = (await res.json()) as { status: string; candidates: { word: string; meaning: string; note: string | null }[]; cached: boolean }
+    expect(body.status).toBe('lookup')
+    expect(body.cached).toBe(false)
+    expect(body.candidates.map((c) => c.word)).toEqual(['der Hefter', 'die Heftmaschine', 'tackern', 'die Heftzange'])
+    expect(body.candidates[0]!.note).toBe('رایج‌ترین واژه')
+    // the prompt names both languages and carries the typed text
+    const request = JSON.stringify(w.aiRequests[0])
+    expect(request).toContain('German')
+    expect(request).toContain('Persian')
+    expect(request).toContain('منگنه')
+    expect(w.logs.at(-1)).toMatchObject({ status: 'ok', prompt_version: 'lookup_v1' })
+  })
+
+  test('the second learner gets it from the cache, free; the half-space and capitals do not matter', async () => {
+    w.aiReplies.push(aiJson(answer))
+    await lookup('ماشین‌حساب')
+    const again = (await (await lookup('ماشین حساب')).json()) as { cached: boolean; candidates: unknown[] }
+    expect(again.cached).toBe(true)
+    expect(again.candidates.length).toBe(4)
+    expect(w.aiRequests.length).toBe(1)
+    expect(w.logs.at(-1)).toMatchObject({ status: 'cache_hit' })
+  })
+
+  test('nothing found is an empty list, not an error', async () => {
+    w.aiReplies.push(aiJson({ candidates: [] }))
+    const body = (await (await lookup('ققققق')).json()) as { candidates: unknown[] }
+    expect(body.candidates).toEqual([])
+    expect(w.logs.at(-1)).toMatchObject({ status: 'rejected' })
+  })
+
+  test('limits and refusals: rate limit, bad input, the same language on both sides, an unreadable answer', async () => {
+    w.counts.minute = 99
+    expect(await errorCode(await lookup('منگنه'))).toBe('rate_limited')
+    w.counts.minute = 0
+    expect(await errorCode(await lookup('منگنه 123'))).toBe('invalid_input')
+    expect(await errorCode(await lookup('a b c d e f'))).toBe('invalid_input')
+    expect(await errorCode(await lookup('stapler', { targetLanguage: 'en', nativeLanguage: 'en' }))).toBe('unsupported_language')
+    w.aiReplies.push(aiJson('not json'), aiJson('still not json'))
+    expect(await errorCode(await lookup('منگنه'))).toBe('ai_invalid_output')
+    expect(w.aiRequests.length).toBe(2)
+  })
+})

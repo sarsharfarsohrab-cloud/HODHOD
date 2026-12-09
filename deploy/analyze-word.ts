@@ -949,6 +949,9 @@ var TARGET = {
     orthography: "All Dutch text follows the current official spelling (Groene Boekje)."
   }
 };
+function pairNames(pair) {
+  return { target: TARGET[pair.target]?.name ?? "German", native: NATIVE[pair.native]?.name ?? "Persian (Farsi)", nativeRules: NATIVE[pair.native]?.rules ?? NATIVE.fa.rules };
+}
 function systemPrompt(pair) {
   const T = TARGET[pair.target];
   const N = NATIVE[pair.native];
@@ -1129,6 +1132,89 @@ function aiOutputToContentInput(raw) {
   };
 }
 
+// supabase/functions/_shared/lookup.ts
+var LOOKUP_VERSION = "lookup_v1";
+var MAX_LOOKUP_LENGTH = 60;
+var MAX_LOOKUP_WORDS = 5;
+var MAX_CANDIDATES = 4;
+var LOOKUP_CHARS = /^[\p{L}\p{M}‌ '’-]+$/u;
+function validateLookupInput(raw) {
+  if (typeof raw !== "string")
+    return { ok: false, code: "empty" };
+  const value = raw.normalize("NFC").replace(/[​‍-‏‪-‮⁦-⁩﻿]/g, "").replace(/\s+/g, " ").replace(/^[\s"'„“”«»()[\].,;:!?؟،…-]+|[\s"'„“”«»()[\].,;:!?؟،…-]+$/g, "").trim();
+  if (!value)
+    return { ok: false, code: "empty" };
+  if (value.length > MAX_LOOKUP_LENGTH || value.split(" ").length > MAX_LOOKUP_WORDS)
+    return { ok: false, code: "too_long" };
+  if (!LOOKUP_CHARS.test(value))
+    return { ok: false, code: "invalid_characters" };
+  const cacheKey = value.toLowerCase().replace(/‌/g, " ").replace(/\p{M}/gu, "").replace(/\s+/g, " ");
+  return { ok: true, value, cacheKey };
+}
+var canLookUp = (pair) => pair.target !== pair.native;
+function lookupMessages(pair, text) {
+  const n = pairNames(pair);
+  const tl = n.target;
+  const nl = n.native;
+  const system = `You help learners of ${tl} whose own language is ${nl}. The learner typed a word or a short expression, usually in ${nl} (sometimes in another language), because they want to know how to say it in ${tl}.
+Return the ${tl} words or fixed expressions that mean it, the most common and useful first, at most ${MAX_CANDIDATES}:
+- "word": the ${tl} dictionary form, exactly as a learner would type it into a dictionary. Nouns with their definite article where ${tl} has articles (e.g. German "der Hefter"). Verbs in the infinitive. Latin script only, no explanations, no slashes, no brackets, no alternatives in one entry.
+- "meaning": the sense this ${tl} word has, in ${nl}, a few words (${n.nativeRules}).
+- "note": when to choose this one rather than the others (everyday vs formal, a region, a nuance, noun vs verb), in ${nl}, one short sentence; null when there is nothing useful to say.
+Give several candidates only when they really differ (different senses of the typed word, a noun and its verb, everyday vs formal). Never invent words; never give a word that only looks similar.
+If the typed text already is ${tl}, return it in its dictionary form as the only candidate. If it is not a real word or expression in any language, return an empty list.`;
+  return { system, user: `Look up in ${tl}: ${JSON.stringify(text)}` };
+}
+var LOOKUP_SCHEMA = {
+  type: "object",
+  properties: {
+    candidates: {
+      type: "array",
+      items: {
+        type: "object",
+        properties: { word: { type: "string" }, meaning: { type: "string" }, note: { type: ["string", "null"] } },
+        required: ["word", "meaning", "note"],
+        additionalProperties: false
+      }
+    }
+  },
+  required: ["candidates"],
+  additionalProperties: false
+};
+var short = (value, max) => {
+  if (typeof value !== "string")
+    return null;
+  const text = value.normalize("NFC").replace(/\s+/g, " ").trim();
+  return text ? text.slice(0, max) : null;
+};
+function readCandidates(text) {
+  let raw;
+  try {
+    raw = JSON.parse(text);
+  } catch {
+    return null;
+  }
+  const list = raw?.candidates;
+  if (!Array.isArray(list))
+    return null;
+  const out = [];
+  const seen = new Set;
+  for (const item of list) {
+    if (typeof item !== "object" || item === null)
+      continue;
+    const entry = item;
+    const checked = validateWordInput(entry.word);
+    const meaning = short(entry.meaning, 120);
+    if (!checked.ok || checked.kind !== "word" || !meaning || seen.has(checked.cacheKey))
+      continue;
+    seen.add(checked.cacheKey);
+    out.push({ word: checked.value, meaning, note: short(entry.note, 200) });
+    if (out.length === MAX_CANDIDATES)
+      break;
+  }
+  return out;
+}
+
 // supabase/functions/_shared/analyzeWord.ts
 var DEFAULTS = { perMinute: 12, perDay: 200, globalDay: 600, timeoutMs: 60000 };
 var MAX_BODY_BYTES = 2000;
@@ -1144,6 +1230,8 @@ async function handleAnalyzeWord(req, env, fetchImpl = fetch, sleep = (ms) => ne
       throw new HttpError(500, "not_configured", "Server is not configured");
     const user = await requireUser(req, env, fetchImpl);
     const body = await readJsonBody(req, MAX_BODY_BYTES);
+    if (body.lookup === true)
+      return await handleLookup(body, user.id, env, fetchImpl, sleep, cors);
     const input = validateWordInput(body.word);
     if (!input.ok)
       throw new HttpError(400, "invalid_input", "The word is not valid", { reason: input.code });
@@ -1230,6 +1318,78 @@ async function handleAnalyzeWord(req, env, fetchImpl = fetch, sleep = (ms) => ne
   } catch (err) {
     return errorResponse(err, cors);
   }
+}
+async function handleLookup(body, userId, env, fetchImpl, sleep, cors) {
+  const input = validateLookupInput(body.word);
+  if (!input.ok)
+    throw new HttpError(400, "invalid_input", "The word is not valid", { reason: input.code });
+  const pair = {
+    target: typeof body.targetLanguage === "string" ? body.targetLanguage : "de",
+    native: typeof body.nativeLanguage === "string" ? body.nativeLanguage : "fa"
+  };
+  if (!isSupportedPair(pair) || !canLookUp(pair))
+    throw new HttpError(400, "unsupported_language", "This language pair is not available yet");
+  const db = adminRest(env, fetchImpl);
+  const started = Date.now();
+  const inputKey = `lookup:${input.cacheKey}`;
+  const log = (status, extra = {}) => db.insert("ai_generation_logs", {
+    user_id: userId,
+    kind: "analyze_word",
+    input: input.value,
+    status,
+    prompt_version: LOOKUP_VERSION,
+    model: env.aiModel,
+    duration_ms: Date.now() - started,
+    ...extra
+  }).catch((e) => console.error("log failed", e instanceof Error ? e.message : e));
+  const rows = await db.select(`ai_word_cache?target_language=eq.${pair.target}&native_language=eq.${pair.native}&input_key=eq.${encodeURIComponent(inputKey)}&prompt_version=eq.${LOOKUP_VERSION}&select=result&limit=1`).catch(() => []);
+  const hit = rows[0]?.result;
+  if (hit?.status === "lookup" && Array.isArray(hit.candidates)) {
+    const candidates = readCandidates(JSON.stringify({ candidates: hit.candidates }));
+    if (candidates) {
+      await log("cache_hit");
+      return json({ status: "lookup", candidates, cached: true }, 200, cors);
+    }
+  }
+  const allowance = await checkAllowance(db, userId, "analyze_word", env.perDayLimit ?? DEFAULTS.perDay);
+  if (!allowance.admin)
+    await enforceRateLimits(db, userId, env);
+  if (!env.aiApiKey || !env.aiModel || !env.aiBaseUrl)
+    throw new HttpError(500, "not_configured", "The AI service is not configured");
+  const { system, user } = lookupMessages(pair, input.value);
+  const messages = [
+    { role: "system", content: system },
+    { role: "user", content: user }
+  ];
+  const usage = { inputTokens: 0, outputTokens: 0 };
+  let candidates = null;
+  try {
+    for (let attempt = 0;attempt < 2 && candidates === null; attempt++) {
+      const answer = await callStructured(messages, env, { name: "word_lookup", schema: LOOKUP_SCHEMA, maxOutputTokens: 1500 }, fetchImpl, sleep);
+      usage.inputTokens += answer.usage.inputTokens;
+      usage.outputTokens += answer.usage.outputTokens;
+      candidates = readCandidates(answer.text);
+    }
+  } catch (err) {
+    await log("error", { error_code: err instanceof HttpError ? err.code : "internal" });
+    throw err;
+  }
+  if (candidates === null) {
+    await log("error", { error_code: "ai_invalid_output", input_tokens: usage.inputTokens, output_tokens: usage.outputTokens });
+    throw new HttpError(502, "ai_invalid_output", "The AI answer was not usable");
+  }
+  const result = { status: "lookup", candidates, cached: false };
+  await log(candidates.length > 0 ? "ok" : "rejected", { input_tokens: usage.inputTokens, output_tokens: usage.outputTokens });
+  await db.insert("ai_word_cache", {
+    target_language: pair.target,
+    native_language: pair.native,
+    input_key: inputKey,
+    prompt_version: LOOKUP_VERSION,
+    model: env.aiModel,
+    result,
+    updated_at: new Date().toISOString()
+  }, "target_language,native_language,input_key,prompt_version").catch((e) => console.error("cache write failed", e instanceof Error ? e.message : e));
+  return json(result, 200, cors);
 }
 function sameKey(word, cacheKey) {
   const checked = validateWordInput(word);

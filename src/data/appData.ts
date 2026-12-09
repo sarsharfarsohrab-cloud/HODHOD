@@ -6,7 +6,7 @@
  * are applied locally at once and queued in an outbox until the server has them.
  * Creating and editing words needs a connection (the first also needs the AI).
  */
-import type { AnalyzeResult } from '../../supabase/functions/_shared/analyzeWord.ts'
+import type { AnalyzeResult, LookupResult } from '../../supabase/functions/_shared/analyzeWord.ts'
 import { normalizeLemma, stripArticle } from '../../supabase/functions/_shared/inputRules.ts'
 import type { PartOfSpeech, WordContent } from '../../supabase/functions/_shared/wordSchema.ts'
 import { addToDay } from '../core/activity.ts'
@@ -624,6 +624,19 @@ export class AppData {
         nativeLanguage: this.profile.nativeLanguage,
         force: options.force === true,
       },
+      { signal: options.signal },
+    )
+  }
+
+  /**
+   * The other way round: words of the learned language for something typed in the learner's own
+   * language ("منگنه" → der Hefter, die Heftmaschine, tackern). Nothing is saved.
+   */
+  lookupWord(text: string, options: { signal?: AbortSignal } = {}): Promise<LookupResult> {
+    if (!this.isOnline()) return Promise.reject(new AppError('offline', 'offline'))
+    return this.client.invoke<LookupResult>(
+      'analyze-word',
+      { word: text, lookup: true, targetLanguage: this.profile.activeTargetLanguage, nativeLanguage: this.profile.nativeLanguage },
       { signal: options.signal },
     )
   }
