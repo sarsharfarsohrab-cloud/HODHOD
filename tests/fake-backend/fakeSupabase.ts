@@ -59,6 +59,8 @@ export class FakeSupabase {
   failNext = new Map<string, number>()
   /** What the stand-in for OpenAI answers; receives the word that was asked for. */
   aiReply: (word: string) => Response | Promise<Response> = () => json({ error: 'no aiReply configured' }, 500)
+  /** Answers "how do I say … in German?" lookups; nothing found unless set. */
+  aiLookup: (text: string) => Response | Promise<Response> = () => aiResponse({ candidates: [] })
   aiCalls = 0
   /** Like Supabase with "Enable Captcha protection": auth calls need a token. */
   requireCaptcha = false
@@ -592,6 +594,7 @@ export class FakeSupabase {
         used_words: words.slice(0, 3),
       })
     }
+    if (first.startsWith('Look up in ')) return this.aiLookup(JSON.parse(first.replace(/^Look up in [^:]+: /, '')) as string)
     const word = JSON.parse(first.replace(/^\p{L}+ (?:word|entry): /u, '')) as string
     return this.aiReply(word)
   }

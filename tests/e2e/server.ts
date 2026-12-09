@@ -30,6 +30,7 @@ function configure() {
     if (customWords[key]) return aiResponse(customWords[key] as Record<string, unknown>)
     if (key === 'aufgeben' || key === 'gab') return aiResponse(asAiOutput(AUFGEBEN, key === 'gab' ? { input_note: '«gab» گذشتهٔ سادهٔ فعل «geben» است؛ این کارت برای «aufgeben» ساخته شد.' } : {}))
     if (key === 'tisch' || key === 'der tisch') return aiResponse(asAiOutput(TISCH))
+    if (key === 'table') return aiResponse({ ...asAiOutput(TISCH), ...empty, status: 'wrong_language' })
     if (key === 'schnell') return aiResponse(asAiOutput(SCHNELL))
     if (key === 'strase') return aiResponse({ ...asAiOutput(TISCH), ...empty, status: 'misspelled', suggestion: 'Straße' })
     if (key === 'straße') {
@@ -81,7 +82,17 @@ Bun.serve({
           backend = new FakeSupabase({ origin: ORIGIN, confirmEmail: body.confirmEmail === true, welcome: body.welcome === true })
           aiMode = 'ok'
           customWords = {}
-          configure()
+          backend.aiLookup = (text) => {
+  const found: Record<string, { word: string; meaning: string; note: string | null }[]> = {
+    'میز': [
+      { word: 'der Tisch', meaning: 'میز', note: 'واژهٔ عمومی برای هر میزی' },
+      { word: 'der Schreibtisch', meaning: 'میز تحریر', note: 'میز کار و نوشتن' },
+    ],
+    table: [{ word: 'der Tisch', meaning: 'table', note: null }],
+  }
+  return aiResponse({ candidates: found[text] ?? [] })
+}
+configure()
           break
         case '/__test/forget-welcome':
           // as after migration 0003: existing accounts have not seen the tour yet

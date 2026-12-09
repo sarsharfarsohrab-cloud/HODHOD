@@ -3,6 +3,7 @@
  * Nothing is saved before the learner presses "confirm".
  */
 import { validateWordInput } from '../../../supabase/functions/_shared/inputRules.ts'
+import { validateLookupInput, type LookupCandidate } from '../../../supabase/functions/_shared/lookup.ts'
 import type { Word } from '../../core/types.ts'
 import { toAppError } from '../../data/errors.ts'
 import type { Ctx, Screen } from '../context.ts'
@@ -11,12 +12,13 @@ import { draftFromResult, draftPanel, saveDraft, type Draft, type DraftPanel } f
 import { mascot } from '../mascot.ts'
 import { describeError, t } from '../strings.ts'
 import { iconButton, openSheet, wordTitle } from '../widgets.ts'
-import { learning, learningInfo } from '../learning.ts'
+import { learning, learningInfo, ownLanguage } from '../learning.ts'
 
 type State =
   | { step: 'input'; value: string; error?: string }
   | { step: 'loading'; word: string }
   | { step: 'suggest'; word: string; suggestion: string }
+  | { step: 'choose'; query: string; candidates: LookupCandidate[] }
   | { step: 'failed'; word: string; message: string; force: boolean; replaceId: string | null }
   | { step: 'draft'; draft: Draft }
 
@@ -59,6 +61,7 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
         }
         return set({ step: 'input', value: word, error: t.create.notAWord(word) })
       }
+      if (result.status === 'wrong_language' && canLookUp() && !options.force) return void lookUp(word) // "stapler" typed by an English speaker learning German
       if (result.status !== 'ok') {
         return set({ step: 'input', value: word, error: result.status === 'wrong_language' ? t.create.wrongLanguage(word) : t.create.notAWord(word) })
       }
@@ -83,6 +86,29 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
     }
   }
 
+  /** Learning a language through itself: nothing to look up the other way round. */
+  const canLookUp = () => learning() !== ownLanguage()
+
+  /** "منگنه" → the words of the learned language for it, to pick one from. */
+  async function lookUp(text: string) {
+    const input = validateLookupInput(text)
+    if (!input.ok) return set({ step: 'input', value: text, error: t.create.inputErrors[input.code] })
+    request?.abort()
+    request = new AbortController()
+    const mine = request
+    set({ step: 'loading', word: input.value })
+    try {
+      const result = await ctx.data.lookupWord(input.value, { signal: mine.signal })
+      if (mine.signal.aborted || destroyed) return
+      if (result.candidates.length === 0) return set({ step: 'input', value: input.value, error: t.create.lookupNone(input.value) })
+      set({ step: 'choose', query: input.value, candidates: result.candidates })
+    } catch (err) {
+      if (mine.signal.aborted || destroyed) return
+      const error = toAppError(err)
+      set({ step: 'input', value: input.value, error: describeError(error) })
+    }
+  }
+
   function duplicateSheet(existing: Word, handlers: { onRegenerate: () => void; onCancel: () => void }) {
     let handled = false
     openSheet(
@@ -103,8 +129,10 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
 
   function submit(raw: string) {
     const input = validateWordInput(raw)
-    if (!input.ok) return set({ step: 'input', value: raw, error: t.create.inputErrors[input.code] })
     if (!ctx.data.sync.online) return set({ step: 'input', value: raw, error: t.errors.offline })
+    // typed in the learner's own script ("منگنه"): look the learned language's words up
+    if (!input.ok && input.code === 'wrong_script' && canLookUp()) return void lookUp(raw)
+    if (!input.ok) return set({ step: 'input', value: raw, error: t.create.inputErrors[input.code] })
     const existing = ctx.data.findDuplicate(input.value)
     if (existing) {
       return duplicateSheet(existing, {
@@ -190,6 +218,35 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
           ),
         )
       }
+      case 'choose': {
+        const { query, candidates } = state
+        return replace(
+          el,
+          h('header', { class: 'topbar' }, h('button', { class: 'icon-btn', type: 'button', 'aria-label': t.common.back, title: t.common.back, onclick: () => set({ step: 'input', value: query }) }, icon('back')), h('h1', null, t.create.title)),
+          h(
+            'section',
+            { class: 'stack lookup' },
+            h('p', { class: 'lookup-query' }, t.create.lookupTitle, ' ', h('bdi', { class: 'lookup-typed' }, query)),
+            h(
+              'ul',
+              { class: 'lookup-list' },
+              candidates.map((c) =>
+                h(
+                  'li',
+                  null,
+                  h(
+                    'button',
+                    { class: 'lookup-item', type: 'button', onclick: () => submit(c.word) },
+                    h('span', { class: 'lookup-text' }, de(c.word, 'lookup-word'), h('span', { class: 'lookup-meaning' }, c.meaning), c.note ? h('small', { class: 'muted' }, c.note) : null),
+                    h('span', { class: 'lookup-go' }, icon('sparkle', { size: 18 })),
+                  ),
+                ),
+              ),
+            ),
+            h('p', { class: 'help' }, t.create.lookupPick),
+          ),
+        )
+      }
       case 'failed': {
         const { word, message, force, replaceId } = state
         return replace(
@@ -221,7 +278,7 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
 
   function renderInput(current: Extract<State, { step: 'input' }>) {
     const input = h('input', {
-      class: 'input create-input', type: 'text', value: current.value, lang: learning(), dir: 'ltr', placeholder: learningInfo().example, maxLength: 240,
+      class: 'input create-input', type: 'text', value: current.value, lang: learning(), dir: 'auto', placeholder: learningInfo().example, maxLength: 240,
       autocapitalize: 'off', autocomplete: 'off', autocorrect: 'off', spellcheck: false, enterKeyHint: 'go',
       'aria-label': t.create.label, 'aria-describedby': 'create-help', 'aria-invalid': current.error ? 'true' : undefined,
       // an old error must not stay next to a corrected word
@@ -235,7 +292,7 @@ export function createScreen(ctx: Ctx, params: Record<string, string>): Screen {
       { class: 'card stack', onsubmit: (e: Event) => { e.preventDefault(); submit(input.value) } },
       h('label', { class: 'field' }, h('span', null, t.create.label), input),
       current.error ? h('p', { class: 'error-text', role: 'alert' }, current.error) : null,
-      h('p', { class: 'help', id: 'create-help' }, t.create.help),
+      h('p', { class: 'help', id: 'create-help' }, t.create.help, canLookUp() ? [h('br'), t.create.lookupHelp] : null),
       h('button', { class: 'btn primary big block', type: 'submit' }, icon('sparkle'), t.create.submit),
     )
     replace(

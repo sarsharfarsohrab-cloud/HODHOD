@@ -138,10 +138,15 @@ await test('complete flow: account → word → bank → study → home → sett
   await page.getByLabel('کلمه یا عبارت آلمانی').fill('ich gehe heute Abend nach Hause und dann sofort ins Bett, weil ich morgen sehr früh aufstehen muss und den ganzen Tag arbeite')
   await page.getByRole('button', { name: 'ساخت کارت' }).click()
   await page.getByText('خیلی بلند است', { exact: false }).waitFor()
+  await page.getByLabel('کلمه یا عبارت آلمانی').fill('میز ۱۲')
+  await page.getByRole('button', { name: 'ساخت کارت' }).click()
+  await page.locator('.error-text').waitFor()
+  assert((await state()).aiCalls === 0, 'invalid input never reaches the AI')
+  // a Persian word is a lookup now (see the lookup test); leave it with the back arrow
   await page.getByLabel('کلمه یا عبارت آلمانی').fill('میز')
   await page.getByRole('button', { name: 'ساخت کارت' }).click()
-  await page.getByText('کلمه را به آلمانی بنویس، نه فارسی.').waitFor()
-  assert((await state()).aiCalls === 0, 'invalid input never reaches the AI')
+  await page.locator('.lookup-item').first().waitFor()
+  await page.getByRole('button', { name: 'برگشت' }).click()
 
   // --- create: draft → edit → confirm
   await page.getByLabel('کلمه یا عبارت آلمانی').fill('aufgeben')
@@ -862,6 +867,53 @@ await test('a first visit opens in English and asks for the language first', asy
   await page.getByText('Wie das Gerät').waitFor()
   assert((await state()).profiles[0].native_language === 'de', 'the new own language is saved')
   await snap(page, 'settings-german')
+  return page
+})
+
+await test('a word typed in the own language is looked up, and the chosen German word becomes its card', async () => {
+  const page = await newPage()
+  await signUp(page)
+  await page.goto(`${BASE}/#/create`)
+  await page.getByText('واژه را بلد نیستی؟ آن را به زبان خودت بنویس.').waitFor()
+  await page.locator('.create-input').fill('میز')
+  await page.locator('form button[type=submit]').click()
+  await page.getByText('واژه‌های مناسب برای').waitFor()
+  await page.getByText('میز تحریر').waitFor()
+  assert((await page.locator('.lookup-item').count()) === 2, 'two German words for میز')
+  await noHorizontalScroll(page, 'lookup')
+  await snap(page, 'lookup')
+  await page.locator('.lookup-item', { hasText: 'der Tisch' }).click()
+  await page.getByRole('button', { name: 'تأیید و ذخیره' }).waitFor()
+  await page.getByRole('button', { name: 'تأیید و ذخیره' }).click()
+  await page.waitForURL(/#\/words\//)
+  assert((await state()).words.some((w) => w.lemma === 'Tisch'), 'the card of the chosen word is saved')
+
+  // nothing found: said plainly, the typed word stays in the field
+  await page.goto(`${BASE}/#/create`)
+  await page.locator('.create-input').fill('ققققق')
+  await page.locator('form button[type=submit]').click()
+  await page.getByText('برای «ققققق» واژه‌ای پیدا نکردم', { exact: false }).waitFor()
+  assert((await page.locator('.create-input').inputValue()) === 'ققققق', 'the typed word stays')
+  return page
+})
+
+await test('an English speaker learning German types an English word and gets the German one', async () => {
+  await control('reset', { welcome: true })
+  const page = await newPage({ language: null })
+  await page.goto(BASE)
+  await page.getByRole('button', { name: 'English' }).click()
+  await page.getByRole('button', { name: 'Create account', exact: true }).click()
+  await page.getByLabel('Name').fill('Ann')
+  await page.getByLabel('Email').fill('ann@example.test')
+  await page.getByLabel('Password').fill('correct horse battery')
+  await page.getByRole('button', { name: 'Create account' }).last().click()
+  await page.getByRole('radio', { name: /German/ }).click()
+  await page.getByRole('heading', { name: 'Hi Ann, welcome!' }).waitFor()
+  await page.goto(`${BASE}/#/create`)
+  await page.locator('.create-input').fill('table')
+  await page.locator('form button[type=submit]').click()
+  await page.getByText('Words for').waitFor()
+  await page.locator('.lookup-item', { hasText: 'der Tisch' }).waitFor()
   return page
 })
 

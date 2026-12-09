@@ -31,6 +31,7 @@ import {
   type AiStatus,
 } from './prompt.ts'
 import { validateWordContent, type ValidationIssue, type WordContent } from './wordSchema.ts'
+import { canLookUp, LOOKUP_SCHEMA, LOOKUP_VERSION, lookupMessages, readCandidates, validateLookupInput, type LookupCandidate } from './lookup.ts'
 
 export interface AnalyzeEnv extends FunctionEnv {
   /** Secret key of the AI provider. Lives only in the function's environment. */
@@ -63,6 +64,13 @@ export type AnalyzeResult =
   | { status: 'misspelled'; suggestion: string; cached: boolean }
   | { status: 'not_a_word' | 'wrong_language'; cached: boolean }
 
+/** The answer to a lookup the other way round (own language → learned language). */
+export interface LookupResult {
+  status: 'lookup'
+  candidates: LookupCandidate[]
+  cached: boolean
+}
+
 
 // Generous enough for importing a vocabulary list in one go, small enough to cap a runaway bill.
 const DEFAULTS = { perMinute: 12, perDay: 200, globalDay: 600, timeoutMs: 60_000 }
@@ -83,6 +91,7 @@ export async function handleAnalyzeWord(
 
     const user = await requireUser(req, env, fetchImpl)
     const body = await readJsonBody(req, MAX_BODY_BYTES)
+    if (body.lookup === true) return await handleLookup(body, user.id, env, fetchImpl, sleep, cors)
 
     const input = validateWordInput(body.word)
     if (!input.ok) throw new HttpError(400, 'invalid_input', 'The word is not valid', { reason: input.code })
@@ -194,6 +203,104 @@ export async function handleAnalyzeWord(
   } catch (err) {
     return errorResponse(err, cors)
   }
+}
+
+/**
+ * "How do I say منگنه in German?" — one small AI call that returns the candidate words; the
+ * learner picks one and the usual analysis makes its card. Cached and limited like the cards.
+ */
+async function handleLookup(
+  body: Record<string, unknown>,
+  userId: string,
+  env: AnalyzeEnv,
+  fetchImpl: FetchLike,
+  sleep: (ms: number) => Promise<void>,
+  cors: Record<string, string>,
+): Promise<Response> {
+  const input = validateLookupInput(body.word)
+  if (!input.ok) throw new HttpError(400, 'invalid_input', 'The word is not valid', { reason: input.code })
+  const pair = {
+    target: typeof body.targetLanguage === 'string' ? body.targetLanguage : 'de',
+    native: typeof body.nativeLanguage === 'string' ? body.nativeLanguage : 'fa',
+  }
+  if (!isSupportedPair(pair) || !canLookUp(pair)) throw new HttpError(400, 'unsupported_language', 'This language pair is not available yet')
+
+  const db = adminRest(env, fetchImpl)
+  const started = Date.now()
+  const inputKey = `lookup:${input.cacheKey}`
+  const log = (status: string, extra: Record<string, unknown> = {}) =>
+    db
+      .insert('ai_generation_logs', {
+        user_id: userId,
+        kind: 'analyze_word',
+        input: input.value,
+        status,
+        prompt_version: LOOKUP_VERSION,
+        model: env.aiModel,
+        duration_ms: Date.now() - started,
+        ...extra,
+      })
+      .catch((e) => console.error('log failed', e instanceof Error ? e.message : e))
+
+  const rows = await db
+    .select<{ result: LookupResult }>(
+      `ai_word_cache?target_language=eq.${pair.target}&native_language=eq.${pair.native}&input_key=eq.${encodeURIComponent(inputKey)}&prompt_version=eq.${LOOKUP_VERSION}&select=result&limit=1`,
+    )
+    .catch(() => [])
+  const hit = rows[0]?.result
+  if (hit?.status === 'lookup' && Array.isArray(hit.candidates)) {
+    const candidates = readCandidates(JSON.stringify({ candidates: hit.candidates }))
+    if (candidates) {
+      await log('cache_hit')
+      return json({ status: 'lookup', candidates, cached: true } satisfies LookupResult, 200, cors)
+    }
+  }
+
+  const allowance = await checkAllowance(db, userId, 'analyze_word', env.perDayLimit ?? DEFAULTS.perDay)
+  if (!allowance.admin) await enforceRateLimits(db, userId, env)
+  if (!env.aiApiKey || !env.aiModel || !env.aiBaseUrl) throw new HttpError(500, 'not_configured', 'The AI service is not configured')
+
+  const { system, user } = lookupMessages(pair, input.value)
+  const messages: ChatMessage[] = [
+    { role: 'system', content: system },
+    { role: 'user', content: user },
+  ]
+  const usage: Usage = { inputTokens: 0, outputTokens: 0 }
+  let candidates: LookupCandidate[] | null = null
+  try {
+    // one answer, and one more try only if it could not be read at all
+    for (let attempt = 0; attempt < 2 && candidates === null; attempt++) {
+      const answer = await callStructured(messages, env, { name: 'word_lookup', schema: LOOKUP_SCHEMA, maxOutputTokens: 1_500 }, fetchImpl, sleep)
+      usage.inputTokens += answer.usage.inputTokens
+      usage.outputTokens += answer.usage.outputTokens
+      candidates = readCandidates(answer.text)
+    }
+  } catch (err) {
+    await log('error', { error_code: err instanceof HttpError ? err.code : 'internal' })
+    throw err
+  }
+  if (candidates === null) {
+    await log('error', { error_code: 'ai_invalid_output', input_tokens: usage.inputTokens, output_tokens: usage.outputTokens })
+    throw new HttpError(502, 'ai_invalid_output', 'The AI answer was not usable')
+  }
+  const result: LookupResult = { status: 'lookup', candidates, cached: false }
+  await log(candidates.length > 0 ? 'ok' : 'rejected', { input_tokens: usage.inputTokens, output_tokens: usage.outputTokens })
+  await db
+    .insert(
+      'ai_word_cache',
+      {
+        target_language: pair.target,
+        native_language: pair.native,
+        input_key: inputKey,
+        prompt_version: LOOKUP_VERSION,
+        model: env.aiModel,
+        result,
+        updated_at: new Date().toISOString(),
+      },
+      'target_language,native_language,input_key,prompt_version',
+    )
+    .catch((e) => console.error('cache write failed', e instanceof Error ? e.message : e))
+  return json(result, 200, cors)
 }
 
 function sameKey(word: string, cacheKey: string): boolean {
