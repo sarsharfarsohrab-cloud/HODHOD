@@ -9002,5 +9002,3855 @@
     }
    }
   ]
+ },
+ {
+  "slug": "talk-feelings",
+  "topic": "talk-feelings",
+  "kind": "expressions",
+  "level": "basic",
+  "emoji": "😊",
+  "title": "حال و احساس: اصطلاح‌های محاوره‌ای",
+  "description": "آلمانی‌ها در گفت‌وگوی روزمره حالشان را این‌طور می‌گویند: خوشحالی، دل‌گرفتگی، عصبانیت، نگرانی، تعجب و خستگی. هر اصطلاح با ترجمهٔ کلمه‌به‌کلمه، معنی واقعی، میزان رایج بودن و لحنش.",
+  "lesson_size": 8,
+  "lesson_titles": [
+   "حال خوب و خوشحالی",
+   "حال بد و دل‌گرفتگی",
+   "عصبانیت",
+   "ترس و نگرانی",
+   "تعجب",
+   "خستگی و بی‌حوصلگی"
+  ],
+  "items": [
+   {
+    "position": 0,
+    "lesson": 1,
+    "input": "Mir geht's gut.",
+    "hint": null,
+    "lemma": "Mir geht's gut.",
+    "normalized_lemma": "Mir geht's gut",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "حالم خوب است.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir geht's gut.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حالم خوب است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Danke der Nachfrage, mir geht's gut.",
+         "fa": "ممنون که پرسیدی، حالم خوب است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "جواب معمول به «Wie geht's?». شکل کاملش Es geht mir gut است.",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Es geht mir gut."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 1,
+    "lesson": 1,
+    "input": "Ich bin gut drauf.",
+    "hint": null,
+    "lemma": "Ich bin gut drauf.",
+    "normalized_lemma": "Ich bin gut drauf",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "سرحالم، حال و حوصله‌ام خوب است.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin gut drauf.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "سرحالم، حال و حوصله‌ام خوب است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Heute bin ich richtig gut drauf.",
+         "fa": "امروز حسابی سرحالم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "برعکسش: Ich bin schlecht drauf.",
+     "literal": "«من خوب رویش هستم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 2,
+    "lesson": 1,
+    "input": "Ich freue mich riesig.",
+    "hint": null,
+    "lemma": "Ich freue mich riesig.",
+    "normalized_lemma": "Ich freue mich riesig",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "خیلی خیلی خوشحالم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich freue mich riesig.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "خیلی خیلی خوشحالم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich freue mich riesig auf den Urlaub.",
+         "fa": "خیلی برای تعطیلات ذوق دارم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "برای چیزی که در راه است: sich freuen auf. برای چیزی که اتفاق افتاده: sich freuen über.",
+     "literal": "«غول‌آسا خوشحالم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 3,
+    "lesson": 1,
+    "input": "im siebten Himmel sein",
+    "hint": null,
+    "lemma": "im siebten Himmel sein",
+    "normalized_lemma": "im siebten Himmel sein",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "از خوشی در پوست خود نگنجیدن (بیشتر از عاشقی)",
+    "content": {
+     "version": 3,
+     "lemma": "im siebten Himmel sein",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از خوشی در پوست خود نگنجیدن (بیشتر از عاشقی)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Seit sie verliebt ist, ist sie im siebten Himmel.",
+         "fa": "از وقتی عاشق شده، روی ابرهاست."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "بار مثبت. مثل «روی ابرها بودن» در فارسی.",
+     "literal": "«در آسمان هفتم بودن»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 4,
+    "lesson": 1,
+    "input": "Das ist der Hammer!",
+    "hint": null,
+    "lemma": "Das ist der Hammer!",
+    "normalized_lemma": "Das ist der Hammer",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "معرکه است! محشر است!",
+    "content": {
+     "version": 3,
+     "lemma": "Das ist der Hammer!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "معرکه است! محشر است!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das neue Album ist echt der Hammer!",
+         "fa": "آلبوم تازه واقعاً محشر است!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "معمولاً مثبت است، ولی با لحن تلخ یعنی «باورنکردنی و بد است». از لحن گوینده می‌فهمی.",
+     "literal": "«این چکش است!»",
+     "register": "slang",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 5,
+    "lesson": 1,
+    "input": "Mir fällt ein Stein vom Herzen.",
+    "hint": null,
+    "lemma": "Mir fällt ein Stein vom Herzen.",
+    "normalized_lemma": "Mir fällt ein Stein vom Herzen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "خیالم راحت شد؛ باری از دوشم برداشته شد.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir fällt ein Stein vom Herzen.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "خیالم راحت شد؛ باری از دوشم برداشته شد.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Die Prüfung ist bestanden, mir fällt ein Stein vom Herzen.",
+         "fa": "امتحان را قبول شدم، خیالم راحت شد."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«سنگی از قلبم می‌افتد»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 6,
+    "lesson": 1,
+    "input": "Du hast mir den Tag gerettet.",
+    "hint": null,
+    "lemma": "Du hast mir den Tag gerettet.",
+    "normalized_lemma": "Du hast mir den Tag gerettet",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "روزم را ساختی.",
+    "content": {
+     "version": 3,
+     "lemma": "Du hast mir den Tag gerettet.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "روزم را ساختی.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Danke für den Kaffee, du hast mir den Tag gerettet!",
+         "fa": "مرسی بابت قهوه، روزم را ساختی!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«روزم را نجات دادی»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 7,
+    "lesson": 1,
+    "input": "Ich könnte die ganze Welt umarmen.",
+    "hint": null,
+    "lemma": "Ich könnte die ganze Welt umarmen.",
+    "normalized_lemma": "Ich könnte die ganze Welt umarmen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "از خوشحالی سر از پا نمی‌شناسم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich könnte die ganze Welt umarmen.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از خوشحالی سر از پا نمی‌شناسم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich habe die Stelle bekommen, ich könnte die ganze Welt umarmen!",
+         "fa": "کار را گرفتم، از خوشحالی سر از پا نمی‌شناسم!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«می‌توانستم همهٔ دنیا را بغل کنم»",
+     "register": "informal",
+     "frequency": 1,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 8,
+    "lesson": 2,
+    "input": "Mir geht's nicht so gut.",
+    "hint": null,
+    "lemma": "Mir geht's nicht so gut.",
+    "normalized_lemma": "Mir geht's nicht so gut",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "حالم زیاد خوب نیست.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir geht's nicht so gut.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حالم زیاد خوب نیست.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich bleibe heute zu Hause, mir geht's nicht so gut.",
+         "fa": "امروز خانه می‌مانم، حالم زیاد خوب نیست."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 9,
+    "lesson": 2,
+    "input": "Ich bin schlecht drauf.",
+    "hint": null,
+    "lemma": "Ich bin schlecht drauf.",
+    "normalized_lemma": "Ich bin schlecht drauf",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "حوصله ندارم؛ حالم گرفته است.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin schlecht drauf.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حوصله ندارم؛ حالم گرفته است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Lass mich bitte in Ruhe, ich bin heute schlecht drauf.",
+         "fa": "لطفاً کاری به کارم نداشته باش، امروز حالم گرفته است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«من بد رویش هستم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 10,
+    "lesson": 2,
+    "input": "die Nase voll haben",
+    "hint": null,
+    "lemma": "die Nase voll haben",
+    "normalized_lemma": "die Nase voll haben",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "از چیزی به ستوه آمدن؛ کلافه شدن",
+    "content": {
+     "version": 3,
+     "lemma": "die Nase voll haben",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از چیزی به ستوه آمدن؛ کلافه شدن",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich habe die Nase voll vom Regen.",
+         "fa": "دیگر از این باران به ستوه آمده‌ام."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "با von: die Nase voll haben von etwas. شکل تندتر و عامیانه‌اش die Schnauze voll haben است.",
+     "literal": "«دماغ را پُر داشتن»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "die Schnauze voll haben"
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 11,
+    "lesson": 2,
+    "input": "am Boden zerstört sein",
+    "hint": null,
+    "lemma": "am Boden zerstört sein",
+    "normalized_lemma": "am Boden zerstört sein",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "به‌کلی داغان و ناامید بودن",
+    "content": {
+     "version": 3,
+     "lemma": "am Boden zerstört sein",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "به‌کلی داغان و ناامید بودن",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Seit der Trennung ist er am Boden zerstört.",
+         "fa": "از وقتی جدا شده‌اند، به‌کلی داغان است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«روی زمین نابود شده بودن»",
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 12,
+    "lesson": 2,
+    "input": "Das geht mir an die Nieren.",
+    "hint": null,
+    "lemma": "Das geht mir an die Nieren.",
+    "normalized_lemma": "Das geht mir an die Nieren",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "این خیلی ناراحتم می‌کند؛ به دلم می‌نشیند.",
+    "content": {
+     "version": 3,
+     "lemma": "Das geht mir an die Nieren.",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "این خیلی ناراحتم می‌کند؛ به دلم می‌نشیند.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Die Nachricht von seinem Unfall geht mir an die Nieren.",
+         "fa": "خبر تصادفش خیلی ناراحتم کرد."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این به کلیه‌هایم می‌رود»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 13,
+    "lesson": 2,
+    "input": "Mir ist zum Heulen zumute.",
+    "hint": null,
+    "lemma": "Mir ist zum Heulen zumute.",
+    "normalized_lemma": "Mir ist zum Heulen zumute",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "دلم می‌خواهد گریه کنم.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir ist zum Heulen zumute.",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دلم می‌خواهد گریه کنم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Nach dem Streit war mir zum Heulen zumute.",
+         "fa": "بعد از دعوا دلم می‌خواست گریه کنم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "heulen در زبان روزمره یعنی گریه کردن (در اصل: زوزه کشیدن).",
+     "literal": "«حالم برای زار زدن است»",
+     "register": "informal",
+     "frequency": 1,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 14,
+    "lesson": 2,
+    "input": "Kopf hoch!",
+    "hint": null,
+    "lemma": "Kopf hoch!",
+    "normalized_lemma": "Kopf hoch",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "سرت را بالا بگیر! ناامید نشو!",
+    "content": {
+     "version": 3,
+     "lemma": "Kopf hoch!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "سرت را بالا بگیر! ناامید نشو!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Kopf hoch, beim nächsten Mal klappt es bestimmt!",
+         "fa": "ناامید نشو، دفعهٔ بعد حتماً جور می‌شود!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«سر بالا!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 15,
+    "lesson": 2,
+    "input": "Das wird schon wieder.",
+    "hint": null,
+    "lemma": "Das wird schon wieder.",
+    "normalized_lemma": "Das wird schon wieder",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "درست می‌شود، غصه نخور.",
+    "content": {
+     "version": 3,
+     "lemma": "Das wird schon wieder.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "درست می‌شود، غصه نخور.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Mach dir keine Sorgen, das wird schon wieder.",
+         "fa": "نگران نباش، درست می‌شود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "برای دلداری دادن به کسی که حالش خوب نیست یا مشکلی دارد.",
+     "literal": "«این باز هم می‌شود»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 16,
+    "lesson": 3,
+    "input": "Das nervt!",
+    "hint": null,
+    "lemma": "Das nervt!",
+    "normalized_lemma": "Das nervt",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "این رو اعصاب است!",
+    "content": {
+     "version": 3,
+     "lemma": "Das nervt!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "این رو اعصاب است!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das ständige Klingeln nervt!",
+         "fa": "این زنگ زدن‌های پشت‌سرهم رو اعصاب است!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Das geht mir auf die Nerven."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 17,
+    "lesson": 3,
+    "input": "Das geht mir auf die Nerven.",
+    "hint": null,
+    "lemma": "Das geht mir auf die Nerven.",
+    "normalized_lemma": "Das geht mir auf die Nerven",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "این رو اعصابم است.",
+    "content": {
+     "version": 3,
+     "lemma": "Das geht mir auf die Nerven.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "این رو اعصابم است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Sein lautes Telefonieren geht mir auf die Nerven.",
+         "fa": "بلند تلفن حرف زدنش رو اعصابم است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "برای آدم هم می‌گویند: Du gehst mir auf die Nerven! (تند است).",
+     "literal": "«این روی اعصابم می‌رود»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 18,
+    "lesson": 3,
+    "input": "Ich bin sauer.",
+    "hint": null,
+    "lemma": "Ich bin sauer.",
+    "normalized_lemma": "Ich bin sauer",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "دلخور و عصبانی‌ام.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin sauer.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دلخور و عصبانی‌ام.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Bist du sauer auf mich?",
+         "fa": "از دست من دلخوری؟"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "از دست کسی: sauer auf jemanden. معنی اصلی sauer «ترش» است.",
+     "literal": "«من ترشم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 19,
+    "lesson": 3,
+    "input": "auf hundertachtzig sein",
+    "hint": null,
+    "lemma": "auf hundertachtzig sein",
+    "normalized_lemma": "auf hundertachtzig sein",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "از عصبانیت جوش آوردن",
+    "content": {
+     "version": 3,
+     "lemma": "auf hundertachtzig sein",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از عصبانیت جوش آوردن",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Als er das gehört hat, war er sofort auf hundertachtzig.",
+         "fa": "وقتی این را شنید، فوراً جوش آورد."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "مثل عقربهٔ سرعت که به ۱۸۰ رسیده.",
+     "literal": "«روی صد و هشتاد بودن»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 20,
+    "lesson": 3,
+    "input": "Mir platzt gleich der Kragen!",
+    "hint": null,
+    "lemma": "Mir platzt gleich der Kragen!",
+    "normalized_lemma": "Mir platzt gleich der Kragen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "دیگر صبرم تمام شده، الان منفجر می‌شوم!",
+    "content": {
+     "version": 3,
+     "lemma": "Mir platzt gleich der Kragen!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دیگر صبرم تمام شده، الان منفجر می‌شوم!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wenn ihr nicht sofort leise seid, platzt mir gleich der Kragen!",
+         "fa": "اگر همین الان ساکت نشوید، منفجر می‌شوم!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«الان یقه‌ام می‌ترکد!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 21,
+    "lesson": 3,
+    "input": "aus der Haut fahren",
+    "hint": null,
+    "lemma": "aus der Haut fahren",
+    "normalized_lemma": "aus der Haut fahren",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "از کوره در رفتن",
+    "content": {
+     "version": 3,
+     "lemma": "aus der Haut fahren",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از کوره در رفتن",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Bei so einer Frage könnte ich aus der Haut fahren.",
+         "fa": "با چنین سؤالی از کوره در می‌روم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«از پوست بیرون پریدن»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 22,
+    "lesson": 3,
+    "input": "Reg dich ab!",
+    "hint": null,
+    "lemma": "Reg dich ab!",
+    "normalized_lemma": "Reg dich ab",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "آرام باش! (به کسی که عصبانی است)",
+    "content": {
+     "version": 3,
+     "lemma": "Reg dich ab!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "آرام باش! (به کسی که عصبانی است)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Reg dich ab, es ist doch nichts passiert.",
+         "fa": "آرام باش، اتفاقی که نیفتاده."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "کمی تند است. مؤدبانه‌ترش: Beruhig dich.",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Beruhig dich."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 23,
+    "lesson": 3,
+    "input": "Das ist mir zu blöd.",
+    "hint": null,
+    "lemma": "Das ist mir zu blöd.",
+    "normalized_lemma": "Das ist mir zu blöd",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "دیگر حوصله‌اش را ندارم؛ ارزشش را ندارد.",
+    "content": {
+     "version": 3,
+     "lemma": "Das ist mir zu blöd.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دیگر حوصله‌اش را ندارم؛ ارزشش را ندارد.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Diese Diskussion ist mir zu blöd, ich gehe.",
+         "fa": "دیگر حوصلهٔ این بحث را ندارم، می‌روم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این برایم زیادی احمقانه است»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 24,
+    "lesson": 4,
+    "input": "Ich mache mir Sorgen.",
+    "hint": null,
+    "lemma": "Ich mache mir Sorgen.",
+    "normalized_lemma": "Ich mache mir Sorgen",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "نگرانم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich mache mir Sorgen.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "نگرانم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich mache mir Sorgen um meine Mutter.",
+         "fa": "نگران مادرم هستم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "نگران کسی یا چیزی: sich Sorgen machen um.",
+     "literal": "«برای خودم نگرانی درست می‌کنم»",
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 25,
+    "lesson": 4,
+    "input": "Mach dir keinen Kopf!",
+    "hint": null,
+    "lemma": "Mach dir keinen Kopf!",
+    "normalized_lemma": "Mach dir keinen Kopf",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "نگرانش نباش؛ فکرش را نکن!",
+    "content": {
+     "version": 3,
+     "lemma": "Mach dir keinen Kopf!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "نگرانش نباش؛ فکرش را نکن!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Mach dir keinen Kopf, ich kümmere mich darum.",
+         "fa": "نگرانش نباش، خودم درستش می‌کنم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«برای خودت سر درست نکن!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 26,
+    "lesson": 4,
+    "input": "Ich bin total nervös.",
+    "hint": null,
+    "lemma": "Ich bin total nervös.",
+    "normalized_lemma": "Ich bin total nervös",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "خیلی استرس دارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin total nervös.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "خیلی استرس دارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Vor dem Vorstellungsgespräch bin ich total nervös.",
+         "fa": "قبل از مصاحبهٔ کاری خیلی استرس دارم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "دام: nervös یعنی «پراسترس»، نه «عصبانی». برای عصبانی بگو sauer یا wütend.",
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 27,
+    "lesson": 4,
+    "input": "Ich habe Schiss.",
+    "hint": null,
+    "lemma": "Ich habe Schiss.",
+    "normalized_lemma": "Ich habe Schiss",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "می‌ترسم؛ ترسیده‌ام.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich habe Schiss.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "می‌ترسم؛ ترسیده‌ام.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Vor der Prüfung habe ich ganz schön Schiss.",
+         "fa": "از امتحان حسابی می‌ترسم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "عامیانه و کمی زمخت. معمولی‌اش: Ich habe Angst.",
+     "literal": null,
+     "register": "slang",
+     "frequency": 2,
+     "alternatives": [
+      "Ich habe Angst."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 28,
+    "lesson": 4,
+    "input": "Mir rutscht das Herz in die Hose.",
+    "hint": null,
+    "lemma": "Mir rutscht das Herz in die Hose.",
+    "normalized_lemma": "Mir rutscht das Herz in die Hose",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "دلم هُری می‌ریزد؛ خیلی می‌ترسم.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir rutscht das Herz in die Hose.",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دلم هُری می‌ریزد؛ خیلی می‌ترسم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Als der Hund plötzlich bellte, rutschte mir das Herz in die Hose.",
+         "fa": "وقتی سگ یک‌دفعه پارس کرد، دلم هُری ریخت."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«قلبم توی شلوارم سُر می‌خورد»",
+     "register": "informal",
+     "frequency": 1,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 29,
+    "lesson": 4,
+    "input": "wie auf glühenden Kohlen sitzen",
+    "hint": null,
+    "lemma": "wie auf glühenden Kohlen sitzen",
+    "normalized_lemma": "wie auf glühenden Kohlen sitzen",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "بی‌تاب منتظر بودن؛ روی آتش بودن",
+    "content": {
+     "version": 3,
+     "lemma": "wie auf glühenden Kohlen sitzen",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "بی‌تاب منتظر بودن؛ روی آتش بودن",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Bis die Ergebnisse kommen, sitze ich wie auf glühenden Kohlen.",
+         "fa": "تا جواب‌ها بیاید، روی آتش نشسته‌ام."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«مثل روی زغال‌های گداخته نشستن»",
+     "register": "informal",
+     "frequency": 1,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 30,
+    "lesson": 5,
+    "input": "Echt?",
+    "hint": null,
+    "lemma": "Echt?",
+    "normalized_lemma": "Echt",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "واقعاً؟",
+    "content": {
+     "version": 3,
+     "lemma": "Echt?",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "واقعاً؟",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Du hast im Lotto gewonnen? Echt?",
+         "fa": "در لاتاری برنده شدی؟ واقعاً؟"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Wirklich?"
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 31,
+    "lesson": 5,
+    "input": "Das gibt’s doch nicht!",
+    "hint": null,
+    "lemma": "Das gibt’s doch nicht!",
+    "normalized_lemma": "Das gibt’s doch nicht",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "باورم نمی‌شود! امکان ندارد!",
+    "content": {
+     "version": 3,
+     "lemma": "Das gibt’s doch nicht!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "باورم نمی‌شود! امکان ندارد!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das gibt’s doch nicht, du bist auch hier!",
+         "fa": "باورم نمی‌شود، تو هم این‌جایی!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "هم برای تعجب خوشایند و هم ناخوشایند.",
+     "literal": "«این که وجود ندارد!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 32,
+    "lesson": 5,
+    "input": "Ach du meine Güte!",
+    "hint": null,
+    "lemma": "Ach du meine Güte!",
+    "normalized_lemma": "Ach du meine Güte",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "ای وای! خدای من!",
+    "content": {
+     "version": 3,
+     "lemma": "Ach du meine Güte!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "ای وای! خدای من!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ach du meine Güte, wie siehst du denn aus?",
+         "fa": "ای وای، این چه سر و وضعی است؟"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«آه، ای نیکی من!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 33,
+    "lesson": 5,
+    "input": "Ich glaub, ich spinne!",
+    "hint": null,
+    "lemma": "Ich glaub, ich spinne!",
+    "normalized_lemma": "Ich glaub, ich spinne",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "باورم نمی‌شود! (بیشتر با عصبانیت)",
+    "content": {
+     "version": 3,
+     "lemma": "Ich glaub, ich spinne!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "باورم نمی‌شود! (بیشتر با عصبانیت)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich glaub, ich spinne, wer hat mein Auto zugeparkt?",
+         "fa": "باورم نمی‌شود، کی جلوی ماشینم پارک کرده؟"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«فکر کنم دارم دیوانه می‌شوم!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 34,
+    "lesson": 5,
+    "input": "Da bin ich platt.",
+    "hint": null,
+    "lemma": "Da bin ich platt.",
+    "normalized_lemma": "Da bin ich platt",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "هاج و واج ماندم؛ دهانم باز ماند.",
+    "content": {
+     "version": 3,
+     "lemma": "Da bin ich platt.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "هاج و واج ماندم؛ دهانم باز ماند.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Du hast geheiratet? Da bin ich echt platt!",
+         "fa": "ازدواج کردی؟ دهانم باز ماند!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«آن‌وقت من صاف شده‌ام»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 35,
+    "lesson": 5,
+    "input": "Mich laust der Affe!",
+    "hint": null,
+    "lemma": "Mich laust der Affe!",
+    "normalized_lemma": "Mich laust der Affe",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "عجب! باورنکردنی است!",
+    "content": {
+     "version": 3,
+     "lemma": "Mich laust der Affe!",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "عجب! باورنکردنی است!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Mich laust der Affe, du hast ja aufgeräumt!",
+         "fa": "عجب، اتاقت را مرتب کرده‌ای!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "قدیمی و شوخی است؛ بیشتر از آدم‌های مسن‌تر می‌شنوی.",
+     "literal": "«میمون دارد مرا شپش‌گیری می‌کند!»",
+     "register": "informal",
+     "frequency": 1,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 36,
+    "lesson": 6,
+    "input": "Ich bin hundemüde.",
+    "hint": null,
+    "lemma": "Ich bin hundemüde.",
+    "normalized_lemma": "Ich bin hundemüde",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "از خستگی دارم می‌میرم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin hundemüde.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "از خستگی دارم می‌میرم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Nach der Wanderung bin ich hundemüde.",
+         "fa": "بعد از کوه‌پیمایی از خستگی دارم می‌میرم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«سگ‌خسته‌ام»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 37,
+    "lesson": 6,
+    "input": "Ich bin fix und fertig.",
+    "hint": null,
+    "lemma": "Ich bin fix und fertig.",
+    "normalized_lemma": "Ich bin fix und fertig",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "به‌کلی از پا افتاده‌ام.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin fix und fertig.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "به‌کلی از پا افتاده‌ام.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Nach dem Umzug war ich fix und fertig.",
+         "fa": "بعد از اسباب‌کشی به‌کلی از پا افتاده بودم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "دام: Ich bin fertig به‌تنهایی یعنی «کارم تمام شد». fix und fertig یا total fertig یعنی داغانم.",
+     "literal": "«ثابت و تمام‌شده‌ام»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 38,
+    "lesson": 6,
+    "input": "Ich bin völlig durch.",
+    "hint": null,
+    "lemma": "Ich bin völlig durch.",
+    "normalized_lemma": "Ich bin völlig durch",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "دیگر رمقی برایم نمانده.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin völlig durch.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دیگر رمقی برایم نمانده.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Nach der Nachtschicht bin ich völlig durch.",
+         "fa": "بعد از شیفت شب دیگر رمقی برایم نمانده."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«کاملاً رد شده‌ام»",
+     "register": "slang",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 39,
+    "lesson": 6,
+    "input": "Ich habe keinen Bock.",
+    "hint": null,
+    "lemma": "Ich habe keinen Bock.",
+    "normalized_lemma": "Ich habe keinen Bock",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "حوصله‌اش را ندارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich habe keinen Bock.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حوصله‌اش را ندارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich habe keinen Bock auf Hausaufgaben.",
+         "fa": "حوصلهٔ تکلیف ندارم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "خیلی رایج، بیشتر بین جوان‌ها. جلوی رئیس یا غریبه نگو؛ مؤدبانه‌اش Ich habe keine Lust است.",
+     "literal": "«بز ندارم»",
+     "register": "slang",
+     "frequency": 3,
+     "alternatives": [
+      "Ich habe keine Lust."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 40,
+    "lesson": 6,
+    "input": "Mir ist langweilig.",
+    "hint": null,
+    "lemma": "Mir ist langweilig.",
+    "normalized_lemma": "Mir ist langweilig",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "حوصله‌ام سر رفته.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir ist langweilig.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حوصله‌ام سر رفته.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Mir ist so langweilig, lass uns rausgehen.",
+         "fa": "حوصله‌ام خیلی سر رفته، بیا برویم بیرون."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "دام: Ich bin langweilig یعنی «من آدم کسل‌کننده‌ای هستم»! حتماً بگو Mir ist langweilig.",
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 41,
+    "lesson": 6,
+    "input": "Mir fallen gleich die Augen zu.",
+    "hint": null,
+    "lemma": "Mir fallen gleich die Augen zu.",
+    "normalized_lemma": "Mir fallen gleich die Augen zu",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "دارم از خواب می‌افتم.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir fallen gleich die Augen zu.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دارم از خواب می‌افتم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Lass uns morgen weitermachen, mir fallen gleich die Augen zu.",
+         "fa": "بیا فردا ادامه بدهیم، دارم از خواب می‌افتم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«الان چشم‌هایم رویم می‌افتند»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   }
+  ]
+ },
+ {
+  "slug": "talk-opinions",
+  "topic": "talk-opinions",
+  "kind": "expressions",
+  "level": "basic",
+  "emoji": "💬",
+  "title": "موافقت و مخالفت: اصطلاح‌های محاوره‌ای",
+  "description": "در گفت‌وگو چطور موافقت کنی، نیمه‌موافق باشی، مؤدبانه یا تند مخالفت کنی، نظرت را بگویی و شک کنی. با میزان رایج بودن و لحن هر جمله تا بدانی کجا بگویی.",
+  "lesson_size": 9,
+  "lesson_titles": [
+   "موافقت کامل",
+   "نیمه‌موافق و بی‌اشتیاق",
+   "مخالفت مؤدبانه",
+   "مخالفت تند",
+   "نظر دادن",
+   "شک و قانع شدن"
+  ],
+  "items": [
+   {
+    "position": 0,
+    "lesson": 1,
+    "input": "Genau!",
+    "hint": null,
+    "lemma": "Genau!",
+    "normalized_lemma": "Genau",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "دقیقاً!",
+    "content": {
+     "version": 3,
+     "lemma": "Genau!",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "دقیقاً!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Genau, so habe ich das auch gemeint.",
+         "fa": "دقیقاً، منظور من هم همین بود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 1,
+    "lesson": 1,
+    "input": "Stimmt.",
+    "hint": null,
+    "lemma": "Stimmt.",
+    "normalized_lemma": "Stimmt",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "درست است.",
+    "content": {
+     "version": 3,
+     "lemma": "Stimmt.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "درست است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Stimmt, das hatte ich ganz vergessen.",
+         "fa": "درست است، کاملاً یادم رفته بود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [
+      "Das stimmt."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 2,
+    "lesson": 1,
+    "input": "Da hast du recht.",
+    "hint": null,
+    "lemma": "Da hast du recht.",
+    "normalized_lemma": "Da hast du recht",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "حق با توست.",
+    "content": {
+     "version": 3,
+     "lemma": "Da hast du recht.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حق با توست.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Da hast du recht, wir sollten früher losfahren.",
+         "fa": "حق با توست، باید زودتر راه بیفتیم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "مؤدبانه با Sie: Da haben Sie recht.",
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 3,
+    "lesson": 1,
+    "input": "Klar!",
+    "hint": null,
+    "lemma": "Klar!",
+    "normalized_lemma": "Klar",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "معلومه! البته!",
+    "content": {
+     "version": 3,
+     "lemma": "Klar!",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "معلومه! البته!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Hilfst du mir kurz? Klar!",
+         "fa": "یک لحظه کمکم می‌کنی؟ معلومه!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Na klar!",
+      "Logisch!"
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 4,
+    "lesson": 1,
+    "input": "Auf jeden Fall!",
+    "hint": null,
+    "lemma": "Auf jeden Fall!",
+    "normalized_lemma": "Auf jeden Fall",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "حتماً! قطعاً!",
+    "content": {
+     "version": 3,
+     "lemma": "Auf jeden Fall!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "حتماً! قطعاً!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Kommst du am Samstag mit? Auf jeden Fall!",
+         "fa": "شنبه می‌آیی؟ حتماً!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«در هر حال!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 5,
+    "lesson": 1,
+    "input": "Das sehe ich genauso.",
+    "hint": null,
+    "lemma": "Das sehe ich genauso.",
+    "normalized_lemma": "Das sehe ich genauso",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "من هم همین نظر را دارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Das sehe ich genauso.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "من هم همین نظر را دارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das sehe ich genauso, der Preis ist zu hoch.",
+         "fa": "من هم همین نظر را دارم، قیمت زیادی بالاست."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این را دقیقاً همین‌طور می‌بینم»",
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 6,
+    "lesson": 1,
+    "input": "Da bin ich ganz deiner Meinung.",
+    "hint": null,
+    "lemma": "Da bin ich ganz deiner Meinung.",
+    "normalized_lemma": "Da bin ich ganz deiner Meinung",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "کاملاً با تو موافقم.",
+    "content": {
+     "version": 3,
+     "lemma": "Da bin ich ganz deiner Meinung.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "کاملاً با تو موافقم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "In diesem Punkt bin ich ganz deiner Meinung.",
+         "fa": "در این مورد کاملاً با تو موافقم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«آن‌جا کاملاً هم‌عقیدهٔ توام»",
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 7,
+    "lesson": 1,
+    "input": "Das kannst du laut sagen!",
+    "hint": null,
+    "lemma": "Das kannst du laut sagen!",
+    "normalized_lemma": "Das kannst du laut sagen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "صد در صد! دقیقاً همین‌طور است!",
+    "content": {
+     "version": 3,
+     "lemma": "Das kannst du laut sagen!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "صد در صد! دقیقاً همین‌طور است!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das Wetter ist schrecklich. Das kannst du laut sagen!",
+         "fa": "هوا افتضاح است. صد در صد!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این را می‌توانی بلند بگویی!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 8,
+    "lesson": 1,
+    "input": "Abgemacht!",
+    "hint": null,
+    "lemma": "Abgemacht!",
+    "normalized_lemma": "Abgemacht",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "قبول! قرارمان همین!",
+    "content": {
+     "version": 3,
+     "lemma": "Abgemacht!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "قبول! قرارمان همین!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wir treffen uns um acht am Bahnhof. Abgemacht!",
+         "fa": "ساعت هشت در ایستگاه همدیگر را می‌بینیم. قبول!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«قرارگذاشته‌شده!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 9,
+    "lesson": 2,
+    "input": "Kann sein.",
+    "hint": null,
+    "lemma": "Kann sein.",
+    "normalized_lemma": "Kann sein",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "شاید؛ ممکن است.",
+    "content": {
+     "version": 3,
+     "lemma": "Kann sein.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "شاید؛ ممکن است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Kann sein, dass er später kommt.",
+         "fa": "ممکن است دیرتر بیاید."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 10,
+    "lesson": 2,
+    "input": "Im Prinzip schon.",
+    "hint": null,
+    "lemma": "Im Prinzip schon.",
+    "normalized_lemma": "Im Prinzip schon",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "اصولاً آره (ولی…)",
+    "content": {
+     "version": 3,
+     "lemma": "Im Prinzip schon.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "اصولاً آره (ولی…)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Hast du Zeit? Im Prinzip schon, aber nicht heute.",
+         "fa": "وقت داری؟ اصولاً آره، ولی امروز نه."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«در اصل، آره»",
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 11,
+    "lesson": 2,
+    "input": "Jein.",
+    "hint": null,
+    "lemma": "Jein.",
+    "normalized_lemma": "Jein",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "هم آره هم نه.",
+    "content": {
+     "version": 3,
+     "lemma": "Jein.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "هم آره هم نه.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Hat dir die Party gefallen? Jein, das Essen war gut, die Musik nicht.",
+         "fa": "از مهمانی خوشت آمد؟ هم آره هم نه؛ غذا خوب بود، موسیقی نه."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "ترکیب ja و nein؛ شوخ و خیلی آلمانی.",
+     "literal": "«آره‌نه»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 12,
+    "lesson": 2,
+    "input": "Von mir aus.",
+    "hint": null,
+    "lemma": "Von mir aus.",
+    "normalized_lemma": "Von mir aus",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "باشه، من مشکلی ندارم (بی‌اشتیاق).",
+    "content": {
+     "version": 3,
+     "lemma": "Von mir aus.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "باشه، من مشکلی ندارم (بی‌اشتیاق).",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Von mir aus können wir auch später essen.",
+         "fa": "من مشکلی ندارم، می‌توانیم دیرتر هم غذا بخوریم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "معمولاً یعنی «برایم مهم نیست، هرطور تو بخواهی». با لحن سرد کمی بی‌حوصله به نظر می‌رسد.",
+     "literal": "«از طرف من»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Meinetwegen."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 13,
+    "lesson": 2,
+    "input": "Meinetwegen.",
+    "hint": null,
+    "lemma": "Meinetwegen.",
+    "normalized_lemma": "Meinetwegen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "باشه، هرطور بخواهی (بی‌اشتیاق).",
+    "content": {
+     "version": 3,
+     "lemma": "Meinetwegen.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "باشه، هرطور بخواهی (بی‌اشتیاق).",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Meinetwegen, dann gehen wir eben ins Kino.",
+         "fa": "باشه، پس می‌رویم سینما."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«به خاطر من»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 14,
+    "lesson": 2,
+    "input": "Mir egal.",
+    "hint": null,
+    "lemma": "Mir egal.",
+    "normalized_lemma": "Mir egal",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "برایم فرقی نمی‌کند.",
+    "content": {
+     "version": 3,
+     "lemma": "Mir egal.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "برایم فرقی نمی‌کند.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Pizza oder Pasta? Mir egal.",
+         "fa": "پیتزا یا پاستا؟ برایم فرقی نمی‌کند."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "ممکن است بی‌ادبانه به نظر برسد. مهربان‌ترش: Mir ist beides recht (هر دو برایم خوب است).",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Mir ist beides recht."
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 15,
+    "lesson": 2,
+    "input": "Wenn du meinst.",
+    "hint": null,
+    "lemma": "Wenn du meinst.",
+    "normalized_lemma": "Wenn du meinst",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "هرطور خودت می‌دانی (ولی من قانع نیستم).",
+    "content": {
+     "version": 3,
+     "lemma": "Wenn du meinst.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "هرطور خودت می‌دانی (ولی من قانع نیستم).",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wenn du meinst, dann machen wir es eben so.",
+         "fa": "هرطور خودت می‌دانی، پس همین‌طور انجامش می‌دهیم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«اگر تو فکر می‌کنی»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 16,
+    "lesson": 2,
+    "input": "Da ist was dran.",
+    "hint": null,
+    "lemma": "Da ist was dran.",
+    "normalized_lemma": "Da ist was dran",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "بی‌راه نمی‌گویی؛ حرفت حساب است.",
+    "content": {
+     "version": 3,
+     "lemma": "Da ist was dran.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "بی‌راه نمی‌گویی؛ حرفت حساب است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Da ist was dran, wir sollten das noch mal prüfen.",
+         "fa": "بی‌راه نمی‌گویی، باید یک بار دیگر بررسی‌اش کنیم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«یک چیزی رویش هست»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 17,
+    "lesson": 3,
+    "input": "Das sehe ich anders.",
+    "hint": null,
+    "lemma": "Das sehe ich anders.",
+    "normalized_lemma": "Das sehe ich anders",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "من جور دیگری فکر می‌کنم.",
+    "content": {
+     "version": 3,
+     "lemma": "Das sehe ich anders.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "من جور دیگری فکر می‌کنم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das sehe ich anders, ich finde den Plan gut.",
+         "fa": "من جور دیگری فکر می‌کنم، به نظرم نقشه خوب است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این را جور دیگری می‌بینم»",
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 18,
+    "lesson": 3,
+    "input": "Da bin ich anderer Meinung.",
+    "hint": null,
+    "lemma": "Da bin ich anderer Meinung.",
+    "normalized_lemma": "Da bin ich anderer Meinung",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "من نظر دیگری دارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Da bin ich anderer Meinung.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "من نظر دیگری دارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Da bin ich anderer Meinung, das ist zu riskant.",
+         "fa": "من نظر دیگری دارم، این زیادی پرخطر است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 19,
+    "lesson": 3,
+    "input": "Ich weiß nicht so recht.",
+    "hint": null,
+    "lemma": "Ich weiß nicht so recht.",
+    "normalized_lemma": "Ich weiß nicht so recht",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "مطمئن نیستم؛ دودلم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich weiß nicht so recht.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "مطمئن نیستم؛ دودلم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich weiß nicht so recht, ob das eine gute Idee ist.",
+         "fa": "مطمئن نیستم این فکر خوبی باشد."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«زیاد درست نمی‌دانم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 20,
+    "lesson": 3,
+    "input": "Ich bin mir da nicht so sicher.",
+    "hint": null,
+    "lemma": "Ich bin mir da nicht so sicher.",
+    "normalized_lemma": "Ich bin mir da nicht so sicher",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "راستش مطمئن نیستم.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich bin mir da nicht so sicher.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "راستش مطمئن نیستم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich bin mir da nicht so sicher, ob er recht hat.",
+         "fa": "راستش مطمئن نیستم که حق با او باشد."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 21,
+    "lesson": 3,
+    "input": "Das stimmt so nicht ganz.",
+    "hint": null,
+    "lemma": "Das stimmt so nicht ganz.",
+    "normalized_lemma": "Das stimmt so nicht ganz",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "این کاملاً درست نیست.",
+    "content": {
+     "version": 3,
+     "lemma": "Das stimmt so nicht ganz.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "این کاملاً درست نیست.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Das stimmt so nicht ganz, der Termin ist am Freitag.",
+         "fa": "این کاملاً درست نیست، قرار جمعه است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این این‌طور کاملاً درست نیست»",
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 22,
+    "lesson": 3,
+    "input": "Na ja.",
+    "hint": null,
+    "lemma": "Na ja.",
+    "normalized_lemma": "Na ja",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "خب… (با تردید)",
+    "content": {
+     "version": 3,
+     "lemma": "Na ja.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "خب… (با تردید)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Hat dir der Film gefallen? Na ja, es ging so.",
+         "fa": "از فیلم خوشت آمد؟ خب… بد نبود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "وقتی نمی‌خواهی رک بگویی «نه».",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 23,
+    "lesson": 3,
+    "input": "Es geht so.",
+    "hint": null,
+    "lemma": "Es geht so.",
+    "normalized_lemma": "Es geht so",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "بد نیست؛ معمولی است.",
+    "content": {
+     "version": 3,
+     "lemma": "Es geht so.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "بد نیست؛ معمولی است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wie war die Party? Es ging so.",
+         "fa": "مهمانی چطور بود؟ معمولی بود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این‌طوری می‌رود»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 24,
+    "lesson": 4,
+    "input": "Auf keinen Fall!",
+    "hint": null,
+    "lemma": "Auf keinen Fall!",
+    "normalized_lemma": "Auf keinen Fall",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "به هیچ وجه!",
+    "content": {
+     "version": 3,
+     "lemma": "Auf keinen Fall!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "به هیچ وجه!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Leihst du ihm dein Auto? Auf keinen Fall!",
+         "fa": "ماشینت را به او قرض می‌دهی؟ به هیچ وجه!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 25,
+    "lesson": 4,
+    "input": "Kommt nicht in Frage!",
+    "hint": null,
+    "lemma": "Kommt nicht in Frage!",
+    "normalized_lemma": "Kommt nicht in Frage",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "اصلاً حرفش را نزن! امکان ندارد!",
+    "content": {
+     "version": 3,
+     "lemma": "Kommt nicht in Frage!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "اصلاً حرفش را نزن! امکان ندارد!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Du willst um drei Uhr nachts nach Hause kommen? Kommt nicht in Frage!",
+         "fa": "می‌خواهی ساعت سه نصف شب برگردی خانه؟ اصلاً حرفش را نزن!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«در سؤال نمی‌آید!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 26,
+    "lesson": 4,
+    "input": "Nie im Leben!",
+    "hint": null,
+    "lemma": "Nie im Leben!",
+    "normalized_lemma": "Nie im Leben",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "عمراً!",
+    "content": {
+     "version": 3,
+     "lemma": "Nie im Leben!",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "عمراً!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich soll Fallschirm springen? Nie im Leben!",
+         "fa": "من چتربازی کنم؟ عمراً!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«هرگز در زندگی!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 27,
+    "lesson": 4,
+    "input": "Das kannst du vergessen!",
+    "hint": null,
+    "lemma": "Das kannst du vergessen!",
+    "normalized_lemma": "Das kannst du vergessen",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "خوابش را ببینی! فکرش را هم نکن!",
+    "content": {
+     "version": 3,
+     "lemma": "Das kannst du vergessen!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "خوابش را ببینی! فکرش را هم نکن!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Dass ich am Sonntag arbeite, kannst du vergessen!",
+         "fa": "این‌که یکشنبه کار کنم را خوابش را ببینی!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این را می‌توانی فراموش کنی!»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 28,
+    "lesson": 4,
+    "input": "Ich denk nicht dran!",
+    "hint": null,
+    "lemma": "Ich denk nicht dran!",
+    "normalized_lemma": "Ich denk nicht dran",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "عمراً این کار را بکنم!",
+    "content": {
+     "version": 3,
+     "lemma": "Ich denk nicht dran!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "عمراً این کار را بکنم!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich soll mich entschuldigen? Ich denk nicht dran!",
+         "fa": "من عذرخواهی کنم؟ عمراً!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«به آن فکر نمی‌کنم!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 29,
+    "lesson": 4,
+    "input": "So ein Quatsch!",
+    "hint": null,
+    "lemma": "So ein Quatsch!",
+    "normalized_lemma": "So ein Quatsch",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "چه حرف مزخرفی!",
+    "content": {
+     "version": 3,
+     "lemma": "So ein Quatsch!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "چه حرف مزخرفی!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "So ein Quatsch, das glaubt doch keiner!",
+         "fa": "چه حرف مزخرفی، هیچ‌کس این را باور نمی‌کند!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "تند است؛ بین دوستان رایج، جلوی رئیس نه.",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [
+      "Quatsch!",
+      "Blödsinn!"
+     ],
+     "reply": null
+    }
+   },
+   {
+    "position": 30,
+    "lesson": 4,
+    "input": "Du spinnst wohl!",
+    "hint": null,
+    "lemma": "Du spinnst wohl!",
+    "normalized_lemma": "Du spinnst wohl",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "مگر دیوانه شده‌ای!",
+    "content": {
+     "version": 3,
+     "lemma": "Du spinnst wohl!",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "مگر دیوانه شده‌ای!",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Du spinnst wohl, ich zahle doch keine hundert Euro dafür!",
+         "fa": "مگر دیوانه شده‌ای، من که برایش صد یورو نمی‌دهم!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "فقط با آدم‌های نزدیک؛ به غریبه توهین است.",
+     "literal": "«لابد داری دیوانه می‌شوی!»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 31,
+    "lesson": 5,
+    "input": "Meiner Meinung nach",
+    "hint": null,
+    "lemma": "Meiner Meinung nach",
+    "normalized_lemma": "Meiner Meinung nach",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "به نظر من",
+    "content": {
+     "version": 3,
+     "lemma": "Meiner Meinung nach",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "به نظر من",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Meiner Meinung nach ist das zu teuer.",
+         "fa": "به نظر من این زیادی گران است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "بعدش فعل بلافاصله می‌آید: Meiner Meinung nach ist …",
+     "literal": "«طبق نظر من»",
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 32,
+    "lesson": 5,
+    "input": "Ich finde es gut.",
+    "hint": null,
+    "lemma": "Ich finde es gut.",
+    "normalized_lemma": "Ich finde es gut",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "به نظرم خوب است.",
+    "content": {
+     "version": 3,
+     "lemma": "Ich finde es gut.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "به نظرم خوب است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ich finde es gut, dass du hilfst.",
+         "fa": "به نظرم خوب است که کمک می‌کنی."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "finden در این‌جا یعنی «به نظر رسیدن»، نه «پیدا کردن».",
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 33,
+    "lesson": 5,
+    "input": "Ehrlich gesagt",
+    "hint": null,
+    "lemma": "Ehrlich gesagt",
+    "normalized_lemma": "Ehrlich gesagt",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "راستش را بخواهی",
+    "content": {
+     "version": 3,
+     "lemma": "Ehrlich gesagt",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "راستش را بخواهی",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ehrlich gesagt habe ich keine Lust.",
+         "fa": "راستش را بخواهی حوصله ندارم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«صادقانه گفته‌شده»",
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 34,
+    "lesson": 5,
+    "input": "Wenn du mich fragst",
+    "hint": null,
+    "lemma": "Wenn du mich fragst",
+    "normalized_lemma": "Wenn du mich fragst",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "اگر نظر مرا بخواهی",
+    "content": {
+     "version": 3,
+     "lemma": "Wenn du mich fragst",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "اگر نظر مرا بخواهی",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wenn du mich fragst, war das ein Fehler.",
+         "fa": "اگر نظر مرا بخواهی، اشتباه بود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«اگر از من بپرسی»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 35,
+    "lesson": 5,
+    "input": "Soweit ich weiß",
+    "hint": null,
+    "lemma": "Soweit ich weiß",
+    "normalized_lemma": "Soweit ich weiß",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "تا جایی که من می‌دانم",
+    "content": {
+     "version": 3,
+     "lemma": "Soweit ich weiß",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "تا جایی که من می‌دانم",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Soweit ich weiß, ist das Geschäft heute geschlossen.",
+         "fa": "تا جایی که من می‌دانم، مغازه امروز بسته است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 36,
+    "lesson": 5,
+    "input": "Das ist Geschmackssache.",
+    "hint": null,
+    "lemma": "Das ist Geschmackssache.",
+    "normalized_lemma": "Das ist Geschmackssache",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "سلیقه‌ای است.",
+    "content": {
+     "version": 3,
+     "lemma": "Das ist Geschmackssache.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "سلیقه‌ای است.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ob das schön ist? Das ist Geschmackssache.",
+         "fa": "این‌که قشنگ است؟ سلیقه‌ای است."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": "«این موضوع سلیقه است»",
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 37,
+    "lesson": 5,
+    "input": "Keine Ahnung.",
+    "hint": null,
+    "lemma": "Keine Ahnung.",
+    "normalized_lemma": "Keine Ahnung",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "نمی‌دانم؛ هیچ نظری ندارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Keine Ahnung.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "نمی‌دانم؛ هیچ نظری ندارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Wo ist mein Schlüssel? Keine Ahnung.",
+         "fa": "کلیدم کجاست؟ نمی‌دانم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "رایج و خودمانی. مؤدبانه‌اش: Das weiß ich leider nicht.",
+     "literal": "«هیچ تصوری نه»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 38,
+    "lesson": 6,
+    "input": "Bist du sicher?",
+    "hint": null,
+    "lemma": "Bist du sicher?",
+    "normalized_lemma": "Bist du sicher",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "مطمئنی؟",
+    "content": {
+     "version": 3,
+     "lemma": "Bist du sicher?",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "مطمئنی؟",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Bist du sicher, dass die Tür zu ist?",
+         "fa": "مطمئنی در بسته است؟"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 39,
+    "lesson": 6,
+    "input": "Das bezweifle ich.",
+    "hint": null,
+    "lemma": "Das bezweifle ich.",
+    "normalized_lemma": "Das bezweifle ich",
+    "pos": "phrase",
+    "cefr": "B1",
+    "primary_meaning": "شک دارم.",
+    "content": {
+     "version": 3,
+     "lemma": "Das bezweifle ich.",
+     "pos": "phrase",
+     "cefr": "B1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "شک دارم.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Ob er pünktlich kommt? Das bezweifle ich.",
+         "fa": "این‌که سر وقت بیاید؟ شک دارم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 40,
+    "lesson": 6,
+    "input": "Wer’s glaubt, wird selig.",
+    "hint": null,
+    "lemma": "Wer’s glaubt, wird selig.",
+    "normalized_lemma": "Wer’s glaubt, wird selig",
+    "pos": "phrase",
+    "cefr": "B2",
+    "primary_meaning": "آره جون خودت! (یعنی باور نمی‌کنم)",
+    "content": {
+     "version": 3,
+     "lemma": "Wer’s glaubt, wird selig.",
+     "pos": "phrase",
+     "cefr": "B2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "آره جون خودت! (یعنی باور نمی‌کنم)",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Er sagt, er war die ganze Zeit in der Bibliothek. Wer’s glaubt, wird selig.",
+         "fa": "می‌گوید تمام وقت در کتابخانه بوده. آره جون خودش!"
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "طعنه‌آمیز است.",
+     "literal": "«هر کس باورش کند، رستگار می‌شود»",
+     "register": "informal",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 41,
+    "lesson": 6,
+    "input": "Mal sehen.",
+    "hint": null,
+    "lemma": "Mal sehen.",
+    "normalized_lemma": "Mal sehen",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "ببینیم چه می‌شود.",
+    "content": {
+     "version": 3,
+     "lemma": "Mal sehen.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "ببینیم چه می‌شود.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Kommst du morgen? Mal sehen.",
+         "fa": "فردا می‌آیی؟ ببینیم چه می‌شود."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "گاهی مؤدبانه یعنی «احتمالاً نه».",
+     "literal": "«ببینیم»",
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 42,
+    "lesson": 6,
+    "input": "Du hast mich überzeugt.",
+    "hint": null,
+    "lemma": "Du hast mich überzeugt.",
+    "normalized_lemma": "Du hast mich überzeugt",
+    "pos": "phrase",
+    "cefr": "A2",
+    "primary_meaning": "قانعم کردی.",
+    "content": {
+     "version": 3,
+     "lemma": "Du hast mich überzeugt.",
+     "pos": "phrase",
+     "cefr": "A2",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "قانعم کردی.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Okay, du hast mich überzeugt, wir nehmen den Zug.",
+         "fa": "باشه، قانعم کردی؛ با قطار می‌رویم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": null,
+     "literal": null,
+     "register": "neutral",
+     "frequency": 2,
+     "alternatives": [],
+     "reply": null
+    }
+   },
+   {
+    "position": 43,
+    "lesson": 6,
+    "input": "Na gut.",
+    "hint": null,
+    "lemma": "Na gut.",
+    "normalized_lemma": "Na gut",
+    "pos": "phrase",
+    "cefr": "A1",
+    "primary_meaning": "باشه دیگر.",
+    "content": {
+     "version": 3,
+     "lemma": "Na gut.",
+     "pos": "phrase",
+     "cefr": "A1",
+     "ipa": null,
+     "meanings": [
+      {
+       "translation": "باشه دیگر.",
+       "note": null,
+       "examples": [
+        {
+         "level": "easy",
+         "de": "Na gut, dann komme ich eben mit.",
+         "fa": "باشه دیگر، پس من هم می‌آیم."
+        }
+       ]
+      }
+     ],
+     "noun": null,
+     "verb": null,
+     "conjugation": null,
+     "adjective": null,
+     "synonyms": [],
+     "antonyms": [],
+     "collocations": [],
+     "notes": "وقتی بالاخره کوتاه می‌آیی.",
+     "literal": null,
+     "register": "informal",
+     "frequency": 3,
+     "alternatives": [],
+     "reply": null
+    }
+   }
+  ]
  }
 ]

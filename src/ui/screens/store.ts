@@ -118,7 +118,7 @@ export function packScreen(ctx: Ctx, params: Record<string, string>): Screen {
   /** names of the groups, for a pack whose lessons are named groups; such a pack has no locked lessons */
   let titles: string[] | null = null
   const lines = () => pack?.kind === 'sentences'
-  const countLabel = (n: number) => (lines() ? s.lessonLines(n) : s.lessonWords(n))
+  const countLabel = (n: number) => (lines() ? s.lessonLines(n) : pack?.kind === 'expressions' ? s.lessonPhrases(n) : s.lessonWords(n))
 
   const wordOf = (entry: { id: string; lemma: string | null; pos: string | null }): Word | undefined => {
     for (const w of ctx.data.words.values()) if (w.packItemId === entry.id && !w.deletedAt) return w

@@ -3,7 +3,8 @@
  * the card schema. `scripts/curated-packs.ts` writes the results to disk.
  */
 import { restaurantPacks } from './restaurant.ts'
-import type { CuratedLine, CuratedPack, CuratedWord, VerbSpec } from './types.ts'
+import { talkPacks } from './talk.ts'
+import type { CuratedLine, CuratedPack, CuratedPhrase, CuratedWord, VerbSpec } from './types.ts'
 import { normalizeLemma } from '../../../supabase/functions/_shared/inputRules.ts'
 import { CONTENT_VERSION, displayWord, validateWordContent, type SixForms, type VerbInfo, type WordContent } from '../../../supabase/functions/_shared/wordSchema.ts'
 
@@ -118,8 +119,25 @@ function lineCard(line: CuratedLine): WordContent {
   }
 }
 
+function phraseCard(phrase: CuratedPhrase): WordContent {
+  return {
+    ...blank(),
+    version: CONTENT_VERSION,
+    lemma: phrase.de,
+    pos: 'phrase',
+    cefr: phrase.lv,
+    meanings: [{ translation: phrase.fa, note: null, examples: [{ level: 'easy', de: phrase.ex[0], fa: phrase.ex[1] }] }],
+    notes: phrase.note ?? null,
+    literal: phrase.lit ?? null,
+    register: phrase.reg,
+    frequency: phrase.freq,
+    alternatives: phrase.alt ?? [],
+    reply: null,
+  }
+}
+
 /** Builds and checks every pack; throws with a list of what is wrong. */
-export function buildCurated(packs: readonly CuratedPack[] = restaurantPacks): BuiltPack[] {
+export function buildCurated(packs: readonly CuratedPack[] = [...restaurantPacks, ...talkPacks]): BuiltPack[] {
   const problems: string[] = []
   const built = packs.map((pack): BuiltPack => {
     const items: BuiltItem[] = []
@@ -128,6 +146,7 @@ export function buildCurated(packs: readonly CuratedPack[] = restaurantPacks): B
       const entries: { card: WordContent; hint: string | null }[] = [
         ...(group.words ?? []).map((w) => ({ card: wordCard(w), hint: null })),
         ...(group.lines ?? []).map((l) => ({ card: lineCard(l), hint: l.who })),
+        ...(group.phrases ?? []).map((p) => ({ card: phraseCard(p), hint: null })),
       ]
       if (entries.length < 3) problems.push(`${pack.slug}: group "${group.title}" is too small`)
       for (const { card, hint } of entries) {
@@ -153,10 +172,10 @@ export function buildCurated(packs: readonly CuratedPack[] = restaurantPacks): B
         })
       }
     })
-    const largest = Math.max(...pack.groups.map((g) => (g.words?.length ?? 0) + (g.lines?.length ?? 0)))
+    const largest = Math.max(...pack.groups.map((g) => (g.words?.length ?? 0) + (g.lines?.length ?? 0) + (g.phrases?.length ?? 0)))
     return {
       slug: pack.slug,
-      topic: 'restaurant',
+      topic: pack.topic,
       kind: pack.kind,
       level: pack.level,
       emoji: pack.emoji,

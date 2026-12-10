@@ -125,6 +125,17 @@ export function packLessonScreen(ctx: Ctx, params: Record<string, string>): Scre
       h('div', { class: 'pl-head' }, wordTitle(c, 'div', 'pl-title'), speakButton(ctx, displayWord(c), { compact: true })),
       h('p', { class: 'pl-meaning' }, c.meanings[0]?.translation ?? ''),
       c.noun?.plural ? h('p', { class: 'small muted', lang: learning(), dir: 'ltr' }, `die ${c.noun.plural}`) : null,
+      // an expression: how common it is, how it sounds, what it says word for word
+      c.frequency || (c.register && c.register !== 'neutral')
+        ? h(
+            'div',
+            { class: 'chips' },
+            c.frequency ? h('span', { class: `chip freq-${c.frequency}` }, '●'.repeat(c.frequency), ' ', t.frequency[c.frequency]) : null,
+            c.register && c.register !== 'neutral' ? h('span', { class: `chip register-${c.register}` }, t.register[c.register]) : null,
+          )
+        : null,
+      c.literal ? h('p', { class: 'small muted' }, `${t.detail.literal}: `, c.literal) : null,
+      c.alternatives?.length ? h('p', { class: 'small muted' }, `${t.detail.alternatives}: `, h('span', { lang: learning(), dir: 'ltr' }, c.alternatives.join(' · '))) : null,
       example
         ? h(
             'div',

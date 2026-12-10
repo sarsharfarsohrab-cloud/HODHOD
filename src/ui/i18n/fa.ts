@@ -827,6 +827,7 @@ export const fa = {
     groupCount: (n: number) => `${num(n)} گروه`,
     sceneCount: (n: number) => `${num(n)} صحنه`,
     lessonLines: (n: number) => `${num(n)} جمله`,
+    lessonPhrases: (n: number) => `${num(n)} اصطلاح`,
     openGroup: "شروع این گروه",
     stepMeet: "آشنایی",
     stepPractice: "تمرین",

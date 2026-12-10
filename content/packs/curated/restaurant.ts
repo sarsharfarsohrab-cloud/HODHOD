@@ -10,6 +10,7 @@ import type { CuratedPack } from './types.ts'
 
 export const restaurantWords: CuratedPack = {
   slug: 'restaurant-words',
+  topic: 'restaurant',
   kind: 'words',
   level: 'basic',
   emoji: '🍽️',
@@ -218,6 +219,7 @@ const K = 'گارسون'
 
 export const restaurantTalk: CuratedPack = {
   slug: 'restaurant-talk',
+  topic: 'restaurant',
   kind: 'sentences',
   level: 'basic',
   emoji: '💬',

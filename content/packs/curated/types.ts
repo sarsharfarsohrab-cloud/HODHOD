@@ -62,15 +62,37 @@ export interface CuratedLine {
   informal?: boolean
 }
 
+/** A colloquial expression or idiom, with everything a learner's idiom dictionary gives. */
+export interface CuratedPhrase {
+  de: string
+  /** word-for-word rendering in the learner's language; only where the meaning is not the sum of the words */
+  lit?: string
+  /** what it really means */
+  fa: string
+  /** 3 very common, 2 common, 1 heard less often */
+  freq: 1 | 2 | 3
+  reg: 'neutral' | 'informal' | 'slang' | 'vulgar'
+  lv: Cefr
+  /** one sentence to listen to, and its translation; never asked about */
+  ex: [string, string]
+  /** when to use it, its tone (positive or negative), a pitfall */
+  note?: string
+  /** other ways to say the same */
+  alt?: string[]
+}
+
 export interface CuratedGroup {
   title: string
   words?: CuratedWord[]
   lines?: CuratedLine[]
+  phrases?: CuratedPhrase[]
 }
 
 export interface CuratedPack {
   slug: string
-  kind: 'words' | 'sentences'
+  /** groups packs in the store ("restaurant", "talk-feelings") */
+  topic: string
+  kind: 'words' | 'sentences' | 'expressions'
   level: 'basic' | 'advanced'
   emoji: string
   title: string
