@@ -1230,6 +1230,25 @@ await test('a hand-written pack: named groups, meeting the words, word-only prac
   return page
 })
 
+await test('an expression pack: each idiom with its literal meaning, how common and how it sounds; practice asks the idiom', async () => {
+  await control('seed-curated')
+  const page = await newPage()
+  await signUp(page)
+  await page.goto(`${BASE}/#/store`)
+  await page.getByText('حال و احساس: اصطلاح‌های محاوره‌ای').click()
+  await page.getByText('۴۲ اصطلاح').waitFor()
+  await page.locator('.lesson', { hasText: 'عصبانیت' }).getByRole('link', { name: 'شروع این گروه' }).click()
+  await page.getByText('auf hundertachtzig sein').waitFor()
+  await page.getByText('«روی صد و هشتاد بودن»').waitFor()
+  await page.locator('.pl-word', { hasText: 'Das nervt!' }).getByText('خیلی رایج').waitFor()
+  await noHorizontalScroll(page, 'expression group')
+  await snap(page, 'expression-group')
+  await page.getByRole('button', { name: 'برویم تمرین' }).click()
+  await page.getByText('۱ / ۸').waitFor()
+  await snap(page, 'expression-practice')
+  return page
+})
+
 await test('a wrong card is reported and fixed for everyone from the admin inbox', async () => {
   const page = await newPage()
   await signUp(page)

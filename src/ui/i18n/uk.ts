@@ -856,6 +856,7 @@ export const uk: Dictionary = {
     groupCount: (n: number) => `Груп: ${num(n)}`,
     sceneCount: (n: number) => `Сцен: ${num(n)}`,
     lessonLines: (n: number) => `Речень: ${num(n)}`,
+    lessonPhrases: (n: number) => `Висловів: ${num(n)}`,
     openGroup: "Почати цю групу",
     stepMeet: "Знайомство",
     stepPractice: "Вправа",

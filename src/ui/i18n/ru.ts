@@ -856,6 +856,7 @@ export const ru: Dictionary = {
     groupCount: (n: number) => `Групп: ${num(n)}`,
     sceneCount: (n: number) => `Сцен: ${num(n)}`,
     lessonLines: (n: number) => `Предложений: ${num(n)}`,
+    lessonPhrases: (n: number) => `Выражений: ${num(n)}`,
     openGroup: "Начать эту группу",
     stepMeet: "Знакомство",
     stepPractice: "Упражнение",

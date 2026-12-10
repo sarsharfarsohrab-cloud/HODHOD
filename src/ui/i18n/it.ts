@@ -827,6 +827,7 @@ export const it: Dictionary = {
     groupCount: (n: number) => `${num(n)} gruppi`,
     sceneCount: (n: number) => `${num(n)} scene`,
     lessonLines: (n: number) => `${num(n)} frasi`,
+    lessonPhrases: (n: number) => `${num(n)} espressioni`,
     openGroup: "Inizia questo gruppo",
     stepMeet: "Scopri",
     stepPractice: "Esercizio",

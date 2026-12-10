@@ -839,6 +839,7 @@ export const ar: Dictionary = {
     groupCount: (n: number) => `${num(n)} مجموعة`,
     sceneCount: (n: number) => `${num(n)} مشهد`,
     lessonLines: (n: number) => `${num(n)} جملة`,
+    lessonPhrases: (n: number) => `${num(n)} تعبيرًا`,
     openGroup: "ابدأ هذه المجموعة",
     stepMeet: "تعرّف",
     stepPractice: "تمرين",

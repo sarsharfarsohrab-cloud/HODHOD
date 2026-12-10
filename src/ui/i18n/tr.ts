@@ -827,6 +827,7 @@ export const tr: Dictionary = {
     groupCount: (n: number) => `${num(n)} grup`,
     sceneCount: (n: number) => `${num(n)} sahne`,
     lessonLines: (n: number) => `${num(n)} cümle`,
+    lessonPhrases: (n: number) => `${num(n)} deyim`,
     openGroup: "Bu grubu başlat",
     stepMeet: "Tanış",
     stepPractice: "Alıştırma",
